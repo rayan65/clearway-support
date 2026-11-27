@@ -5,18 +5,10 @@ The support and privacy pages for Clearway, served by GitHub Pages.
 - `index.html` — the Support URL (App Store Guideline 1.5)
 - `privacy.html` — the Privacy Policy URL (Guideline 5.1.1(i))
 
-## Before this goes live
+## Where it lives
 
-1. **Add the contact.** Both pages carry a `<!-- CONTACT: owner to supply -->` slot and
-   neither has a contact method yet. Guideline 1.5 requires the Support URL to include an
-   easy way to contact the developer, so publishing without it risks a review cycle.
-2. **Check the effective date.** `privacy.html` says *Effective November 27, 2026*. It
-   should be the date the page actually goes live.
-3. **Turn on Pages** (Settings → Pages → Deploy from branch → `main` / root) and make the
-   repository public. The URLs are then
-   `https://rayan65.github.io/clearway-support/` and `.../privacy.html`.
-
-The app links to the privacy URL from Settings, so the link is dead until step 3.
+`https://rayan65.github.io/clearway-support/` and `.../privacy.html`, served by GitHub
+Pages from `main` (root). Support questions arrive as issues on this repository.
 
 ## Keeping it true
 
